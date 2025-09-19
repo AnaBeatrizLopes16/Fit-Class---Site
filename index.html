@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIT CLASS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">FIT CLASS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#hero">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#aulas">Aulas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#planos">Planos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="hero" class="mt-5 pt-3">
+  <div id="carouselHero" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/academia moderna.jpg" class="d-block w-100" alt="Academia moderna">
+        <div class="carousel-caption d-none d-md-block">
+          <h1>FIT CLASS</h1>
+          <p>Transforme sua vida através do movimento</p>
+          <a href="#planos" class="btn btn-warning btn-lg">Conheça nossos planos</a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselHero" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselHero" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+</section>
+
+<section id="sobre" class="container py-5">
+  <h2 class="text-center mb-4">Sobre Nós</h2>
+  <p class="text-center">A FIT CLASS é uma academia moderna, com equipamentos de última geração e profissionais qualificados. Nosso objetivo é transformar sua vida com saúde, disciplina e motivação.</p>
+</section>
+
+<section id="aulas" class="container py-5">
+  <h2 class="text-center mb-4">Nossas Aulas</h2>
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="img/musculação.jfif" class="card-img-top" alt="Musculação">
+        <div class="card-body">
+          <h5 class="card-title">Musculação</h5>
+          <p class="card-text">Treinos personalizados para ganho de força e resistência.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="img/funcional.jpg" class="card-img-top" alt="Funcional">
+        <div class="card-body">
+          <h5 class="card-title">Funcional</h5>
+          <p class="card-text">Exercícios dinâmicos que melhoram mobilidade e condicionamento.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img src="img/dança.jpg" class="card-img-top" alt="Dança">
+        <div class="card-body">
+          <h5 class="card-title">Dança</h5>
+          <p class="card-text">Aulas divertidas que queimam calorias e elevam o astral.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="planos" class="container py-5">
+  <h2 class="text-center mb-4">Nossos Planos</h2>
+  <div class="btn-group d-flex justify-content-center mb-4" role="group">
+    <button type="button" class="btn btn-dark">Básico</button>
+    <button type="button" class="btn btn-dark">Plus</button>
+    <button type="button" class="btn btn-dark">Premium</button>
+  </div>
+  <div class="row">
+    <div class="col-12 col-sm-6 col-md-4 mb-4">
+      <div class="card h-100 text-center">
+        <div class="card-body">
+          <h5 class="card-title">Plano Básico</h5>
+          <h6 class="card-subtitle mb-2 text-muted">R$ 89,90/mês</h6>
+          <ul class="list-unstyled mt-3 mb-4 text-start">
+            <li>✅ Acesso limitado (6h-20h)</li>
+            <li>✅ Equipamentos de musculação e cardio</li>
+            <li>✅ 1 aula coletiva/semana</li>
+          </ul>
+          <a href="#" class="btn btn-warning">Assinar</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 mb-4">
+      <div class="card h-100 text-center">
+        <div class="card-body">
+          <h5 class="card-title">Plano Plus</h5>
+          <h6 class="card-subtitle mb-2 text-muted">R$ 119,90/mês</h6>
+          <ul class="list-unstyled mt-3 mb-4 text-start">
+            <li>✅ Acesso completo</li>
+            <li>✅ Até 3 aulas coletivas/semana</li>
+            <li>✅ Acompanhamento mensal</li>
+          </ul>
+          <a href="#" class="btn btn-warning">Assinar</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 mb-4">
+      <div class="card h-100 text-center">
+        <div class="card-body">
+          <h5 class="card-title">Plano Premium</h5>
+          <h6 class="card-subtitle mb-2 text-muted">R$ 159,90/mês</h6>
+          <ul class="list-unstyled mt-3 mb-4 text-start">
+            <li>✅ Acesso 24/7</li>
+            <li>✅ Aulas ilimitadas</li>
+            <li>✅ Treinamento personalizado</li>
+          </ul>
+          <a href="#" class="btn btn-warning">Assinar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="container py-5">
+  <h2 class="text-center mb-4">Contato</h2>
+  <form>
+    <div class="mb-3">
+      <label class="form-label">Nome</label>
+      <input type="text" class="form-control" placeholder="Seu nome">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">E-mail</label>
+      <input type="email" class="form-control" placeholder="Seu e-mail">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Mensagem</label>
+      <textarea class="form-control" rows="4" placeholder="Sua mensagem"></textarea>
+    </div>
+    <button type="submit" class="btn btn-dark">Enviar</button>
+  </form>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
